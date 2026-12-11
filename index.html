@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Vida Sana: conoce productos naturales, sus propiedades, formas de consumo y precios.">
+  <title>Vida Sana | Productos naturales</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+  <div class="topbar">Bienestar natural para acompañar tu día a día</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#inicio"><span class="brand-mark">✿</span> Vida Sana</a>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Alimentación consciente · Productos naturales</div>
+        <h1>Pequeños hábitos,<br>gran bienestar.</h1>
+        <p>Descubre ingredientes de origen natural que puedes incorporar a tus comidas. Conoce sus características, cómo
+          consumirlos y qué nutrientes aportan.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">Explorar productos</a>
+          <a class="btn btn-ghost" href="#nosotros">Conócenos</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de hojas">
+        <div>
+          <div class="leaf">🌿</div>
+          <div class="hero-note">Natural · Simple · Consciente</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="productos">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Nuestro catálogo</div>
+        <h2>Productos naturales</h2>
+        <p class="section-desc">Explora nuestra selección. Abre “Conoce más” para leer sobre su consumo, propiedades y
+          aporte nutricional.</p>
+      </div>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="search" type="search" placeholder="Buscar un producto..." aria-label="Buscar productos">
+      </div>
+    </div>
+
+    <div class="grid" id="productGrid">
+      <article class="product" data-name="tocosh papa fermentada harina">
+        <img src="img/tocosh.jpeg" alt="Tocosh en polvo y trozos de papa fermentada">
+        <div class="product-content">
+          <span class="tag">Tradición andina</span>
+          <h3>Tocosh</h3>
+          <div class="price">S/ 30.00</div>
+          <p class="summary">Alimento tradicional andino elaborado mediante la fermentación de la papa. Se encuentra
+            también en presentación de harina.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> aporta principalmente carbohidratos y contiene compuestos producidos
+                durante la fermentación.</li>
+              <li><strong>¿Cómo se consume?</strong> La harina puede cocinarse en mazamorras o mezclarse en
+                preparaciones calientes siguiendo las indicaciones del envase.</li>
+              <li><strong>Aporte al cuerpo:</strong> proporciona energía; su proceso de fermentación puede aportar
+                microorganismos y compuestos propios del alimento.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="algas marinas alga yodo minerales">
+        <img src="img/algas marinas.jpeg" alt="Algas marinas comestibles">
+        <div class="product-content">
+          <span class="tag">Origen marino</span>
+          <h3>Algas marinas</h3>
+          <div class="price">S/ 30.00</div>
+          <p class="summary">Alimento marino que puede aportar fibra, proteínas y minerales; su composición cambia según
+            la especie.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> algunas variedades contienen yodo, fibra y otros minerales.</li>
+              <li><strong>¿Cómo se consume?</strong> En pequeñas cantidades, hidratadas o incorporadas a sopas,
+                ensaladas y guisos, según el tipo y las instrucciones del producto.</li>
+              <li><strong>Aporte al cuerpo:</strong> el yodo contribuye a producir hormonas tiroideas que regulan el
+                metabolismo.</li>
+              <li><strong>Precaución:</strong> el contenido de yodo puede ser muy alto. Personas con problemas de
+                tiroides, embarazadas y niños deben consultar antes de consumirlas.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="algarrobo harina polvo vaina">
+        <img src="img/algarrobo.jpeg" alt="Harina de algarrobo y vainas">
+        <div class="product-content">
+          <span class="tag">Fruto peruano</span>
+          <h3>Algarrobo</h3>
+          <div class="price">S/ 25.00</div>
+          <p class="summary">La harina de algarrobo se obtiene de las vainas del árbol y tiene un sabor naturalmente
+            dulce.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> contiene fibra dietaria, carbohidratos y minerales como calcio y
+                potasio.</li>
+              <li><strong>¿Cómo se consume?</strong> Puede agregarse a batidos, avena, panqueques y preparaciones de
+                repostería.</li>
+              <li><strong>Aporte al cuerpo:</strong> la fibra contribuye al tránsito intestinal y los carbohidratos
+                aportan energía.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="maca harina raíz andina">
+        <img src="img/maca.jpeg" alt="Maca en polvo y raíces de maca">
+        <div class="product-content">
+          <span class="tag">Raíz andina</span>
+          <h3>Maca</h3>
+          <div class="price">S/ 40.00</div>
+          <p class="summary">Raíz cultivada en los Andes peruanos. Su harina es una forma práctica de añadirla a
+            distintas preparaciones.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> la harina aporta carbohidratos, fibra, proteínas y minerales como hierro
+                y potasio.</li>
+              <li><strong>¿Cómo se consume?</strong> Mezclada en bebidas, avena, yogur, mazamorras o masas. Sigue la
+                porción indicada en el envase.</li>
+              <li><strong>Aporte al cuerpo:</strong> aporta energía y nutrientes que participan en funciones normales
+                del organismo.</li>
+              <li><strong>Nota:</strong> no está demostrado que la maca cure enfermedades o aumente por sí sola la
+                fertilidad o el rendimiento.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="curcuma cúrcuma polvo raiz">
+        <img src="img/curcuma.jpeg" alt="Cúrcuma en polvo y raíces frescas">
+        <div class="product-content">
+          <span class="tag">Especia natural</span>
+          <h3>Cúrcuma</h3>
+          <div class="price">S/ 25.00</div>
+          <p class="summary">Especia de color amarillo intenso que contiene curcuminoides, entre ellos la curcumina.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> contiene curcumina y otros compuestos vegetales estudiados por su
+                actividad antioxidante.</li>
+              <li><strong>¿Cómo se consume?</strong> Como condimento en sopas, guisos, arroces o bebidas; en cantidades
+                culinarias.</li>
+              <li><strong>Aporte al cuerpo:</strong> aporta compuestos vegetales que forman parte de una alimentación
+                variada.</li>
+              <li><strong>Precaución:</strong> los suplementos concentrados pueden causar molestias y se han asociado a
+                daño hepático en algunas formulaciones. Consulta antes de usarlos.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="moringa hojas polvo">
+        <img src="img/moringa.jpeg" alt="Moringa en polvo y hojas verdes">
+        <div class="product-content">
+          <span class="tag">Hojas verdes</span>
+          <h3>Moringa</h3>
+          <div class="price">S/ 35.00</div>
+          <p class="summary">Planta cuyas hojas se consumen secas o en polvo y contienen diversos nutrientes y
+            compuestos vegetales.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> las hojas aportan fibra, proteínas y micronutrientes como calcio, hierro
+                y vitamina C; las cantidades dependen del procesamiento.</li>
+              <li><strong>¿Cómo se consume?</strong> Las hojas o el polvo pueden añadirse a sopas, guisos o batidos,
+                respetando la etiqueta.</li>
+              <li><strong>Aporte al cuerpo:</strong> sus nutrientes contribuyen al mantenimiento de huesos, tejidos y
+                funciones normales del organismo.</li>
+              <li><strong>Precaución:</strong> si estás embarazada, lactando o tomas medicamentos, consulta con un
+                profesional antes de usarla como suplemento.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="7 siete semillas harina granos">
+        <img src="img/7 semillas.jpeg" alt="Mezcla de siete semillas y granos">
+        <div class="product-content">
+          <span class="tag">Mezcla de granos</span>
+          <h3>7 semillas</h3>
+          <div class="price">S/ 15.00</div>
+          <p class="summary">Mezcla de semillas y granos molidos. La combinación exacta puede variar según el
+            fabricante.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> según sus ingredientes, puede aportar fibra, proteínas, grasas
+                saludables, vitaminas y minerales.</li>
+              <li><strong>¿Cómo se consume?</strong> En bebidas cocidas, mazamorras, avena, panes o panqueques. Revisa
+                los ingredientes y la preparación del empaque.</li>
+              <li><strong>Aporte al cuerpo:</strong> la fibra apoya la digestión y las proteínas contribuyen al
+                mantenimiento de los tejidos.</li>
+              <li><strong>Importante:</strong> verifica la lista de semillas para identificar posibles alérgenos.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="product" data-name="maiz morado maíz harina polvo">
+        <img src="img/maiz morado.jpeg" alt="Harina de maíz morado y mazorcas moradas">
+        <div class="product-content">
+          <span class="tag">Cereal peruano</span>
+          <h3>Harina de maíz morado</h3>
+          <div class="price">S/ 25.00</div>
+          <p class="summary">Harina elaborada a partir de maíz morado, característico por sus pigmentos naturales
+            llamados antocianinas.</p>
+          <details>
+            <summary>Conoce más</summary>
+            <ul class="detail-list">
+              <li><strong>Propiedades:</strong> contiene antocianinas, compuestos antioxidantes propios de su
+                pigmentación, además de carbohidratos y fibra.</li>
+              <li><strong>¿Cómo se consume?</strong> En mazamorra, bebidas cocidas, panqueques, queques y otras recetas.
+              </li>
+              <li><strong>Aporte al cuerpo:</strong> aporta energía y fibra; sus antocianinas forman parte de los
+                compuestos vegetales de una dieta variada.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <div class="empty" id="empty">No encontramos productos con ese nombre. Prueba otra búsqueda.</div>
+    </div>
+
+    <section class="info-band">
+      <div>
+        <h3>🌱 Una alimentación variada</h3>
+        <p>Estos productos pueden complementar una alimentación equilibrada. Ningún alimento por sí solo reemplaza una
+          dieta variada, un tratamiento médico ni las recomendaciones de un profesional de salud.</p>
+      </div>
+      <div class="notice">
+        <h3>Antes de consumir</h3>
+        <p>Lee la etiqueta, verifica los ingredientes, alérgenos y modo de preparación. Si tienes una condición médica,
+          estás embarazada o tomas medicamentos, consulta con un profesional antes de usar productos concentrados o
+          suplementos.</p>
+      </div>
+    </section>
+  </main>
+
+  <section class="about" id="nosotros">
+    <div class="about-inner">
+      <div>
+        <div class="section-kicker">Nuestra idea</div>
+        <h2>Conecta con lo natural</h2>
+        <p>En Vida Sana reunimos productos naturales para que conozcas sus características y encuentres nuevas formas de
+          incorporarlos a tu alimentación cotidiana. Elige con información y disfruta cada ingrediente con moderación.
+        </p>
+      </div>
+      <div style="font-size:4.2rem" aria-hidden="true">🍃</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="brand" style="color:white"><span class="brand-mark"
+            style="background:#e4c477;color:#173e2e">✿</span> Vida Sana</div>
+        <p>Productos naturales para tu día a día.</p>
+      </div>
+      <p>© <span id="year"></span> Vida Sana. Todos los derechos reservados.</p>
+    </div>
+    <div class="sources">
+      Información nutricional general consultada en:
+      <a href="https://andina.pe/agencia/noticia-ambrosia-andina-es-tocosh-y-como-se-obtiene-beneficios-brinda-a-salud-990890.aspx"
+        target="_blank" rel="noopener">Agencia Andina (tocosh)</a> ·
+      <a href="https://sites.peru.info/es-pe/superfoods/detalle/super-algarrobo" target="_blank" rel="noopener">PROMPERÚ
+        (algarrobo)</a> ·
+      <a href="https://tablasperuanas.ins.gob.pe/node/1596" target="_blank" rel="noopener">INS (maca)</a> ·
+      <a href="https://www.aesan.gob.es/AECOSAN/docs/documentos/para_consumidor/recomendaciones_consumo_algas_yodo.pdf"
+        target="_blank" rel="noopener">AESAN (algas y yodo)</a> ·
+      <a href="https://www.nccih.nih.gov/health/turmeric" target="_blank" rel="noopener">NCCIH (cúrcuma)</a> ·
+      <a href="https://pgc-snia.inia.gob.pe/entities/publication/504b4106-94c2-4302-a071-a527d21f2916" target="_blank"
+        rel="noopener">INIA (maíz morado)</a>.
+      <br>Las descripciones son informativas y no constituyen consejo médico. Las imágenes son ilustrativas.
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

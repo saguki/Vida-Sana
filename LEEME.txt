@@ -1,0 +1,19 @@
+VIDA SANA - Proyecto para Visual Studio Code
+
+ESTRUCTURA
+- index.html: estructura y contenido de la página.
+- css/styles.css: estilos y diseño adaptable.
+- js/script.js: buscador y año del pie de página.
+- images/: fotografías ilustrativas de los 8 productos.
+
+CÓMO ABRIRLO
+1. Descomprime Vida_Sana_VSCode.zip.
+2. Abre Visual Studio Code.
+3. Ve a Archivo > Abrir carpeta y selecciona Vida_Sana_VSCode.
+4. Abre index.html.
+5. Para verlo, usa la extensión Live Server (clic derecho > Open with Live Server)
+   o abre index.html directamente en tu navegador.
+
+Incluye los 8 productos, precios de la captura, imágenes, descripción, propiedades,
+forma de consumo, aporte nutricional y buscador. Precios interpretados en soles (S/).
+La información es educativa y no sustituye orientación médica.
